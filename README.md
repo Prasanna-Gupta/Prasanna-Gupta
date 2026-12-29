@@ -1,3 +1,11 @@
-<img src="./assets/hero.svg" width="100%" alt="Prasanna. If I use it, I end up rebuilding it." />
-<a href="https://github.com/Prasanna-Gupta/dotfiles"><img src="./assets/laptop.svg" width="25%" alt="Laptop: my desktop, Prasanna OS" /></a><a href="https://github.com/Prasanna-Gupta/Lift-Log"><img src="./assets/gym.svg" width="25%" alt="Gym: my app, KineZen" /></a><a href="https://github.com/Prasanna-Gupta/NextChapter"><img src="./assets/books.svg" width="25%" alt="Books: our library, NextChapter" /></a><a href="https://github.com/Prasanna-Gupta/MineTwin"><img src="./assets/mine.svg" width="25%" alt="Coal mine: yes, really, MineTwin" /></a>
-<a href="https://www.behance.net/prasannagupta"><img src="./assets/behance.svg" width="25%" alt="Behance" /></a><a href="https://www.youtube.com/@pg-13Studios"><img src="./assets/youtube.svg" width="25%" alt="YouTube" /></a><a href="https://www.instagram.com/_pg__13/"><img src="./assets/instagram.svg" width="25%" alt="Instagram" /></a><a href="https://www.linkedin.com/in/prasanna-gupta-ba6636330"><img src="./assets/linkedin.svg" width="25%" alt="LinkedIn" /></a>
+<a href="https://prasanna-gupta.vercel.app"><img src="./museum/door.webp" width="100%" alt="Prasanna Gupta, engineer who designs. Opens the website." /></a>
+
+I build live simulations, websites and Android apps, and I design the screens people use. If I use it, I end up rebuilding it.
+
+Final-year ICT student at Dhirubhai Ambani University. Open to full-time roles from 2027.
+
+**[Visit the museum of my work](https://prasanna-gupta.vercel.app)** &nbsp; [Resume](https://prasanna-gupta.vercel.app/resume) &nbsp; [LinkedIn](https://www.linkedin.com/in/prasanna404) &nbsp; [Email](mailto:guptaprasanna171@gmail.com)
+
+<a href="https://prasanna-gupta.vercel.app/work/minetwin"><img src="./museum/minetwin.webp" width="50%" alt="MineTwin, a live 3D copy of a coal mine" /></a><a href="https://prasanna-gupta.vercel.app/work/nextchapter"><img src="./museum/nextchapter.webp" width="50%" alt="NextChapter, a site for reading books" /></a><a href="https://prasanna-gupta.vercel.app/work/kinezen"><img src="./museum/kinezen.webp" width="50%" alt="KineZen, a workout app for Android" /></a><a href="https://prasanna-gupta.vercel.app/work/zettaquant"><img src="./museum/zettaquant.webp" width="50%" alt="ZettaQuant, a website redesign" /></a>
+
+More from me: [my Linux desktop](https://github.com/Prasanna-Gupta/dotfiles), [Behance](https://www.behance.net/prasannagupta), [YouTube](https://www.youtube.com/@pg-13Studios), [Instagram](https://www.instagram.com/_pg__13/), and [everything else in the archive](https://prasanna-gupta.vercel.app/archive).
